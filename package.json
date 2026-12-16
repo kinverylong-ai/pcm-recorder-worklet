@@ -1,0 +1,48 @@
+{
+  "name": "pcm-recorder-worklet",
+  "version": "1.0.0",
+  "description": "Browser AudioWorkletProcessor that downsamples 48kHz Float32 mic audio to 16kHz Int16 PCM frames with zero-copy transfer and an RMS barge-in energy gate.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    },
+    "./worklet": "./src/pcm-recorder-worklet.js"
+  },
+  "files": [
+    "src/",
+    "types/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "audioworklet",
+    "pcm",
+    "webaudio",
+    "resampler",
+    "vad",
+    "barge-in",
+    "voice-ai",
+    "silero-vad",
+    "int16"
+  ],
+  "author": "Gurdharam Jeet Singh <kinverylong-ai@users.noreply.github.com>",
+  "license": "MIT",
+  "homepage": "https://www.gurdharam.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kinverylong-ai/pcm-recorder-worklet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kinverylong-ai/pcm-recorder-worklet/issues"
+  }
+}
