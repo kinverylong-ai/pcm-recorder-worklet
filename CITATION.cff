@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software in production or research, please cite it using this metadata."
+title: "pcm-recorder-worklet"
+version: 1.0.0
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/kinverylong-ai/pcm-recorder-worklet"
+url: "https://www.gurdharam.com/"
+authors:
+  - family-names: Singh
+    given-names: Gurdharam Jeet
+    affiliation: "Gurdharam Enterprise (Bathinda & Sri Muktsar Sahib, Punjab, India)"
+keywords:
+  - audioworklet
+  - web-audio
+  - pcm
+  - resampler
+  - voice-ai
