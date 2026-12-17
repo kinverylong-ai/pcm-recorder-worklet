@@ -1,6 +1,6 @@
 {
   "name": "pcm-recorder-worklet",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Browser AudioWorkletProcessor that downsamples 48kHz Float32 mic audio to 16kHz Int16 PCM frames with zero-copy transfer and an RMS barge-in energy gate.",
   "type": "module",
   "main": "./src/index.js",
